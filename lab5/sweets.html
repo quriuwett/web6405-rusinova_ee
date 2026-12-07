@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сладости - Cuteffee</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/sweets.js" defer></script>
+</head>
+<body>
+    <div id="header">
+        <img class="mascot" src="images/cat.png" alt="Пушин розовый">
+        <div>
+            <h1>Cuteffee</h1>
+            <div class="menu">
+                <a href="index.html">Главная</a>
+                <a href="sweets.html" class="active">Сладости</a>
+                <a href="brewing.html">Способы заваривания</a>
+                <a href="contacts.html">Контакты</a>
+            </div>
+        </div>
+    </div>
+    <div class="content grid-layout">
+        <div class="card">
+            <h2>Наши сладости</h2>
+            <p>К хорошему кофе нужен хороший десерт! Мы собрали самые <span class="highlight">няшные</span>
+               сладости и подсказали, с каким напитком они дружат лучше всего.</p>
+            <img src="images/pusheen.jpg" alt="Милый пушин" width="240">
+        </div>
+
+        <div class="card">
+            <h2>Меню десертов</h2>
+            <table id="sweets-table">
+                <tr>
+                    <th class="left">Десерт</th>
+                    <th class="left">Описание</th>
+                    <th class="center">Лучше с</th>
+                    <th class="right">Цена, ₽</th>
+                </tr>
+            </table>
+            <p id="updateInfo" class="hint">Загружаем меню...</p>
+            <p class="note">Все десерты готовим <strong>каждое утро</strong> из свежих продуктов.</p>
+        </div>
+    </div>
+    <div id="footer">
+    </div>
+</body>
+</html>
