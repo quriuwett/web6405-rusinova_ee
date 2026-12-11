@@ -4,6 +4,10 @@ class Contact {
         this.email = email;
         this.submition = submition;
     }
+
+    format() {
+        return "Имя: " + this.name + ", Email: " + this.email + ", Согласие: " + (this.submition ? "да" : "нет");
+    }
 }
 
 const form = document.getElementById("contact-form");
@@ -15,5 +19,5 @@ form.addEventListener("submit", function(event) {
     const agreement = document.getElementById("agreement").checked;
 
     const contact = new Contact(name, email, agreement);
-    console.log(contact);
+    console.log(contact.format());
 });
